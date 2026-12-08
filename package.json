@@ -6,6 +6,6 @@
   "description": "Test wit.ai message API queries in the browser",
   "license": "MIT",
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test"
   }
 }
