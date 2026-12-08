@@ -2,31 +2,53 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Wit.AI API Tester</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wit.ai API Tester: test message queries in the browser</title>
+    <meta name="description" content="Send text queries to the wit.ai message API and read intents, entities and traits with confidence. Runs in the browser, your token stays in localStorage.">
+    <link rel="canonical" href="https://sharmadhiraj.github.io/wit-ai-api-tester/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wit.ai API Tester">
+    <meta property="og:description" content="Test wit.ai message API queries in the browser: intents, entities, traits, curl export.">
+    <meta property="og:url" content="https://sharmadhiraj.github.io/wit-ai-api-tester/">
+    <meta property="og:image" content="https://raw.githubusercontent.com/sharmadhiraj/wit-ai-api-tester/master/screenshots/screenshot_1.png">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Wit.ai API Tester",
+     "description":"Browser tool to test wit.ai message API queries.","applicationCategory":"DeveloperApplication",
+     "operatingSystem":"Any","url":"https://sharmadhiraj.github.io/wit-ai-api-tester/","sameAs":["https://github.com/sharmadhiraj/wit-ai-api-tester"]}
+    </script>
     <link href="style.css" rel="stylesheet">
 </head>
 <body>
-<h2>Wit.AI API Tester</h2>
-<hr>
-<div>
-    <h4>Request</h4>
-    <label>
-        <textarea id="request" rows="4" style="width: 60%"></textarea>
-    </label>
-    <br>
-    <button onclick="get()">Query</button>
-</div>
-<br>
-<hr>
-<div>
-    <h4>Response</h4>
-    <pre id="response">
-
-    </pre>
-</div>
-
-<div>
-</div>
-<script src="main.js"></script>
+<main>
+    <h1>Wit.ai API Tester</h1>
+    <form id="form">
+        <label>Server Access Token
+            <input id="token" type="password" autocomplete="off" placeholder="From Settings, App Details">
+        </label>
+        <label>API version
+            <input id="version" type="text" inputmode="numeric" pattern="\d{8}">
+        </label>
+        <label>Query
+            <textarea id="text" rows="3" placeholder="What is the weather in Sydney tomorrow?"></textarea>
+        </label>
+        <div class="actions">
+            <button type="submit">Query</button>
+            <button type="button" id="copy-curl" class="secondary">Copy curl</button>
+        </div>
+    </form>
+    <section id="summary-box" hidden>
+        <h2>Result</h2>
+        <table><thead><tr><th>Type</th><th>Value</th><th>Confidence</th></tr></thead><tbody id="summary"></tbody></table>
+    </section>
+    <section>
+        <h2>Response <button type="button" id="copy-response" class="secondary small">Copy</button></h2>
+        <pre id="response">Nothing yet.</pre>
+    </section>
+    <section id="history-box" hidden>
+        <h2>History</h2>
+        <ul id="history"></ul>
+    </section>
+</main>
+<script type="module" src="src/app.js"></script>
 </body>
 </html>
