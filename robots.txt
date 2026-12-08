@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sharmadhiraj.github.io/wit-ai-api-tester/sitemap.xml

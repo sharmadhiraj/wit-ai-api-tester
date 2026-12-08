@@ -1,0 +1,30 @@
+# Wit.ai API Tester
+
+> Browser tool to send text queries to the wit.ai message API and read intents, entities and traits with confidence.
+
+## When to use
+
+- Use it when you want to try a wit.ai query without writing a curl command.
+- Not for: training or managing a wit.ai app, voice (speech) requests, or server-side use.
+
+## Facts
+
+- Static page, no build, no backend. Calls https://api.wit.ai/message directly from the browser.
+- The Server Access Token is saved in localStorage only. Keeps the last 10 queries. Version 2.0.0, MIT.
+
+## Features
+
+- Query box with encoded text and an editable API version (YYYYMMDD)
+- Table of intents, entities and traits with confidence
+- Raw JSON response and HTTP status
+- Copy response and Copy curl
+
+## Example
+
+Query "What is the weather in Sydney tomorrow?" returns intents, entities and traits for the message.
+
+## Links
+
+- [Live demo](https://sharmadhiraj.github.io/wit-ai-api-tester/)
+- [README](https://github.com/sharmadhiraj/wit-ai-api-tester#readme)
+- [CHANGELOG](https://github.com/sharmadhiraj/wit-ai-api-tester/blob/master/CHANGELOG.md)
