@@ -1,0 +1,11 @@
+{
+  "name": "wit-ai-api-tester",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Test wit.ai message API queries in the browser",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
